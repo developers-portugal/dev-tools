@@ -88,38 +88,31 @@ const ColorPickerTool = () => {
       </header>
 
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="space-y-6">
           <Card>
             <CardHeader>
-              <CardTitle>Color Preview</CardTitle>
-              <CardDescription>Select your color</CardDescription>
+              <CardTitle>Select Color</CardTitle>
+              <CardDescription>Pick a color or enter a hex code</CardDescription>
             </CardHeader>
-            <CardContent className="space-y-6">
-              <div
-                className="w-full h-64 rounded-lg border-2 border-border shadow-lg transition-all duration-300"
-                style={{ backgroundColor: color }}
-              />
-              <div className="space-y-2">
-                <label className="text-sm font-medium">Pick a color</label>
-                <div className="flex gap-3">
-                  <input
-                    type="color"
-                    value={color}
-                    onChange={(e) => setColor(e.target.value)}
-                    className="h-12 w-20 rounded border-2 border-border cursor-pointer"
-                  />
-                  <Input
-                    type="text"
-                    value={color}
-                    onChange={(e) => setColor(e.target.value)}
-                    className="flex-1 font-mono"
-                  />
-                </div>
+            <CardContent>
+              <div className="flex gap-3 items-center">
+                <input
+                  type="color"
+                  value={color}
+                  onChange={(e) => setColor(e.target.value)}
+                  className="h-12 w-20 rounded border-2 border-border cursor-pointer"
+                />
+                <Input
+                  type="text"
+                  value={color}
+                  onChange={(e) => setColor(e.target.value)}
+                  className="flex-1 font-mono"
+                />
               </div>
             </CardContent>
           </Card>
 
-          <div className="space-y-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <Card>
               <CardHeader>
                 <CardTitle>HEX</CardTitle>
