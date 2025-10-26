@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Button } from '../ui/button';
 import { Input } from '../ui/input';
@@ -10,10 +10,32 @@ import { Toaster } from '../ui/toaster';
 const TimestampConverterTool = () => {
   const navigate = useNavigate();
   const { toast } = useToast();
-  const [timestamp, setTimestamp] = useState('');
-  const [humanDate, setHumanDate] = useState('');
+  
+  // Initialize with current timestamp and date
+  const now = Date.now();
+  const currentDate = new Date(now);
+  const formattedDate = currentDate.toISOString().slice(0, 16); // Format for datetime-local input
+  
+  const [timestamp, setTimestamp] = useState(Math.floor(now / 1000).toString());
+  const [humanDate, setHumanDate] = useState(formattedDate);
   const [results, setResults] = useState(null);
   const [copiedField, setCopiedField] = useState('');
+
+  // Auto-convert on initial load
+  useEffect(() => {
+    // Convert initial timestamp
+    const ts = parseInt(timestamp);
+    const date = new Date(ts * 1000);
+    
+    setResults({
+      fullDate: date.toString(),
+      iso: date.toISOString(),
+      utc: date.toUTCString(),
+      local: date.toLocaleString(),
+      date: date.toLocaleDateString(),
+      time: date.toLocaleTimeString()
+    });
+  }, []);
 
   const convertFromTimestamp = () => {
     try {
