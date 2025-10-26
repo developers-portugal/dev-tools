@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useTheme } from '../context/ThemeContext';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/card';
 import { Button } from '../components/ui/button';
-import { Sun, Moon, Binary, Palette, StickyNote, Fingerprint } from 'lucide-react';
+import { Sun, Moon, Binary, Palette, StickyNote, Fingerprint, FileJson, Link, KeyRound, Hash, Clock, FileText, Regex } from 'lucide-react';
 
 const HomePage = () => {
   const navigate = useNavigate();
