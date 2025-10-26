@@ -98,23 +98,6 @@ const TimestampConverterTool = () => {
     }
   };
 
-  const getCurrentTimestamp = () => {
-    const now = Date.now();
-    const date = new Date(now);
-    
-    setResults({
-      unixSeconds: Math.floor(now / 1000).toString(),
-      unixMilliseconds: now.toString(),
-      iso: date.toISOString(),
-      fullDate: date.toString()
-    });
-
-    toast({
-      title: 'Current Timestamp',
-      description: 'Current timestamp generated'
-    });
-  };
-
   const copyToClipboard = (text, field) => {
     navigator.clipboard.writeText(text);
     setCopiedField(field);
