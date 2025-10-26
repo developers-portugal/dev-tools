@@ -41,6 +41,62 @@ const HomePage = () => {
       icon: Fingerprint,
       path: '/uuid',
       color: 'from-orange-500 to-orange-600'
+    },
+    {
+      id: 'json',
+      title: 'JSON Formatter',
+      description: 'Format, validate, and minify JSON data',
+      icon: FileJson,
+      path: '/json-formatter',
+      color: 'from-cyan-500 to-cyan-600'
+    },
+    {
+      id: 'url',
+      title: 'URL Encoder/Decoder',
+      description: 'Encode and decode URLs and query parameters',
+      icon: Link,
+      path: '/url-encoder',
+      color: 'from-indigo-500 to-indigo-600'
+    },
+    {
+      id: 'jwt',
+      title: 'JWT Decoder',
+      description: 'Decode and inspect JSON Web Tokens',
+      icon: KeyRound,
+      path: '/jwt-decoder',
+      color: 'from-red-500 to-red-600'
+    },
+    {
+      id: 'hash',
+      title: 'Hash Generator',
+      description: 'Generate MD5, SHA-1, and SHA-256 hashes',
+      icon: Hash,
+      path: '/hash-generator',
+      color: 'from-pink-500 to-pink-600'
+    },
+    {
+      id: 'timestamp',
+      title: 'Timestamp Converter',
+      description: 'Convert between Unix timestamps and human-readable dates',
+      icon: Clock,
+      path: '/timestamp-converter',
+      color: 'from-teal-500 to-teal-600'
+    },
+    {
+      id: 'markdown',
+      title: 'Markdown Preview',
+      description: 'Live markdown editor with real-time preview',
+      icon: FileText,
+      path: '/markdown-preview',
+      color: 'from-yellow-500 to-yellow-600'
+    },
+    {
+      id: 'regex',
+      title: 'Regex Tester',
+      description: 'Test regular expressions with live matching',
+      icon: Regex,
+      path: '/regex-tester',
+      color: 'from-violet-500 to-violet-600'
     }
   ];
 
